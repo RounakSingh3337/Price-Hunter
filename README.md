@@ -16,6 +16,7 @@ Price Hunter AI is a Chrome extension that compares product prices across Amazon
 
 ## 🛠️ Tech Stack
 - JavaScript (Chrome Extension)
+- PHP
 - Python (Backend Scripts)
 - SerpAPI (Product Data Fetching)
 - Claude API (AI Processing)
